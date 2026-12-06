@@ -34,3 +34,6 @@ HAND_CONNECTIONS = [
     (0, 17), (17, 18), (18, 19), (19, 20),
     (5, 9), (9, 13), (13, 17),
 ]
+
+def ensure_model():
+    bundled = 
