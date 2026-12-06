@@ -1,0 +1,36 @@
+import json
+import os
+import time
+import urllib.request
+import tkinter as tk
+from tkinter import messagebox, ttk
+import cv2
+import mediapipe as mp
+from mediapipe.tasks import python
+from mediapipe.tasks.python import vision
+from PIL import Image, ImageTk
+
+from ml_utils import (
+    add_samples_and_train,
+    delete_sign,
+    extract_two_hand_features,
+    list_trained_signs,
+    load_classifier,
+)
+from paths import data_path, resource_path
+from voice import OfflineSpeaker, save_translation
+
+MODEL_URL = (
+    "https://storage.googleapis.com/mediapipe-models/"
+    "hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task"
+)
+SAMPLES_PER_SIGN = 40
+
+HAND_CONNECTIONS = [
+    (0, 1), (1, 2), (2, 3), (3, 4),
+    (0, 5), (5, 6), (6, 7), (7, 8),
+    (0, 9), (9, 10), (10, 11), (11, 12),
+    (0, 13), (13, 14), (14, 15), (15, 16),
+    (0, 17), (17, 18), (18, 19), (19, 20),
+    (5, 9), (9, 13), (13, 17),
+]
