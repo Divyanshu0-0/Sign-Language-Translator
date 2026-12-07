@@ -52,3 +52,5 @@ def draw_hand(frame, landmarks):
         cv2.line(frame, points[start], points[end], (0, 220, 120), 2)
     for x, y in points:
         cv2.circle(frame, (x, y), 4, (255, 255, 255), -1)
+
+def
