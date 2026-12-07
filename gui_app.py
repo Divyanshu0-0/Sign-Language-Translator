@@ -39,3 +39,8 @@ def ensure_model():
     bundled = resource_path("hand_landmarker.task")
     if os.path.exists(bundled):
         return bundled
+    local = data_path("hand_landmarker.task")
+    if not os.path.exists(local):
+        print("Downloading hand_landmarker.task (one-time setup)...")
+        urllib.request.urlretrieve(MODEL_URL, local)
+    return local
