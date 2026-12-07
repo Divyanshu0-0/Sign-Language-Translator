@@ -44,3 +44,8 @@ def ensure_model():
         print("Downloading hand_landmarker.task (one-time setup)...")
         urllib.request.urlretrieve(MODEL_URL, local)
     return local
+
+def draw_hand(frame, landmarks):
+    h, w, = frame.shape
+    points = [(int(lm.x * w), int(lm.y * h)) for lm in landmarks]
+    
