@@ -36,4 +36,6 @@ HAND_CONNECTIONS = [
 ]
 
 def ensure_model():
-    bundled = 
+    bundled = resource_path("hand_landmarker.task")
+    if os.path.exists(bundled):
+        return bundled
