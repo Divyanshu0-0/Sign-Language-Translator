@@ -48,4 +48,7 @@ def ensure_model():
 def draw_hand(frame, landmarks):
     h, w, = frame.shape
     points = [(int(lm.x * w), int(lm.y * h)) for lm in landmarks]
-    
+    for start, end in HAND_CONNECTIONS:
+        cv2.line(frame, points[start], points[end], (0, 220, 120), 2)
+    for x, y in points:
+        cv2.circle(frame, (x, y), 4, (255, 255, 255), -1)
