@@ -62,3 +62,6 @@ def classify_rules(lm):
 
     if fingers == [True, True, True, True]:
         return "HELLO"
+    if fingers == [True, True, False, False]:
+        return "THANKS YOU"
+    
