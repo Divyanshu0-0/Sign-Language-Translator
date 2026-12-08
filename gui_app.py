@@ -59,3 +59,6 @@ def classify_rules(lm):
     ring_up = lm[16].y < lm[14].y
     pinky_up = lm[20].y < lm[18].y
     fingers = [index_up, middle_up, ring_up, pinky_up]
+
+    if fingers == [True, True, True, True]:
+        return "HELLO"
