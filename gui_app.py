@@ -56,3 +56,6 @@ def draw_hand(frame, landmarks):
 def classify_rules(lm):
     index_up = lm[8].y < lm[6].y
     middle_up = lm[2].y < lm[10].y
+    ring_up = lm[16].y < lm[14].y
+    pinky_up = lm[20].y < lm[18].y
+    fingers = [index_up, middle_up, ring_up, pinky_up]
