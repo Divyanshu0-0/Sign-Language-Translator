@@ -72,3 +72,6 @@ def classify_rules(lm):
         return "STOP"
     return None
 
+class SignTranslatorApp:
+    def __init__(self, root):
+        self.root = root
