@@ -53,4 +53,6 @@ def draw_hand(frame, landmarks):
     for x, y in points:
         cv2.circle(frame, (x, y), 4, (255, 255, 255), -1)
 
-def
+def classify_rules(lm):
+    index_up = lm[8].y < lm[6].y
+    middle_up = lm[2].y < lm[10].y
