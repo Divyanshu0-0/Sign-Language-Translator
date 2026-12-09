@@ -3,6 +3,7 @@ import os
 import time
 import urllib.request
 import tkinter as tk
+from logging import config
 from tkinter import messagebox, ttk
 import cv2
 import mediapipe as mp
@@ -81,5 +82,8 @@ class SignTranslatorApp:
         if os.path.exists(icon_file):
             try:
                 self.root.iconbitmap(icon_file)
-                except Exception:
+            except Exception:
                 pass
+
+        self.speaker = offlineSpeaker()
+        self.config_file = data_path("config.json")
