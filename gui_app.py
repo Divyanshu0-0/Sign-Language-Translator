@@ -85,10 +85,16 @@ class SignTranslatorApp:
             except Exception:
                 pass
 
-        self.speaker = offlineSpeaker()
+        self.speaker = OfflineSpeaker()
         self.config_file = data_path("config.json")
         cfg = self._load_config()
         self.current_lang = cfg.get("lang", "en")
         self.hold_seconds = tk.DoubleVar(value=cfg.get("hold_seconds", 0.8))
         self.auto_speak = tk.BooleanVar(value=cfg.get("auto_speak", True))
         self.sentence_signs = []
+
+        # Live detection state
+        self.candidate_sign = None
+        self.candidate_start = 0.0
+        self.last_added_sign = None
+        self.last_ts = 0
