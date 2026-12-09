@@ -89,3 +89,6 @@ class SignTranslatorApp:
         self.config_file = data_path("config.json")
         cfg = self._load_config()
         self.current_lang = cfg.get("lang", "en")
+        self.hold_seconds = tk.DoubleVar(value=cfg.get("hold_seconds", 0.8))
+        self.auto_speak = tk.BooleanVar(value=cfg.get("auto_speak", True))
+        self.sentence_signs = []
