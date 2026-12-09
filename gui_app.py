@@ -77,3 +77,6 @@ class SignTranslatorApp:
         self.root = root
         self.root.title("Offline Sign Language Translator")
         self.root.configure(bg="#18181b")
+        icon_file = resource_path("app.ico")
+        if os.path.exists(icon_file):
+            try:
