@@ -87,3 +87,5 @@ class SignTranslatorApp:
 
         self.speaker = offlineSpeaker()
         self.config_file = data_path("config.json")
+        cfg = self._load_config()
+        self.current_lang = cfg.get("lang", "en")
