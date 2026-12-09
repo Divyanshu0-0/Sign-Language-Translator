@@ -80,3 +80,6 @@ class SignTranslatorApp:
         icon_file = resource_path("app.ico")
         if os.path.exists(icon_file):
             try:
+                self.root.iconbitmap(icon_file)
+                except Exception:
+                pass
