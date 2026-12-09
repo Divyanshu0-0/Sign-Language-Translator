@@ -75,3 +75,5 @@ def classify_rules(lm):
 class SignTranslatorApp:
     def __init__(self, root):
         self.root = root
+        self.root.title("Offline Sign Language Translator")
+        self.root.configure(bg="#18181b")
