@@ -104,3 +104,6 @@ class SignTranslatorApp:
         self.train_sign_name = ""
         self.train_start_time = 0.0
         self.train_samples = []
+
+        # Load MediaPipe HandLandmarker with 2-hand support
+        model_path = ensure_model()
