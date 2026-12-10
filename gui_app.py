@@ -98,3 +98,7 @@ class SignTranslatorApp:
         self.candidate_start = 0.0
         self.last_added_sign = None
         self.last_ts = 0
+
+        # In-app training state
+        self.mode = "LIVE"  # "LIVE", "COUNTDOWN", or "RECORDING"
+        
