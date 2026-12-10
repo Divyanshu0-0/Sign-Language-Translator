@@ -107,3 +107,8 @@ class SignTranslatorApp:
 
         # Load MediaPipe HandLandmarker with 2-hand support
         model_path = ensure_model()
+        with open(model_path, "rb") as f:
+            model_bytes = f.read()
+        options = vision.HandLandmarkerOptions(
+            base_options=python.BaseOptions(model_asset_buffer=model_bytes),
+            running_mode=vision.RunningMode.VIDEO,
