@@ -112,3 +112,9 @@ class SignTranslatorApp:
         options = vision.HandLandmarkerOptions(
             base_options=python.BaseOptions(model_asset_buffer=model_bytes),
             running_mode=vision.RunningMode.VIDEO,
+            num_hands=2,
+            min_hand_detection_confidence=0.6,
+            min_tracking_confidence=0.6,
+        )
+        self.detector = vision.HandLandmarker.create_from_options(options)
+        self.custom_clf = load_classifier()
