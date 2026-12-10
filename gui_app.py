@@ -101,4 +101,6 @@ class SignTranslatorApp:
 
         # In-app training state
         self.mode = "LIVE"  # "LIVE", "COUNTDOWN", or "RECORDING"
-        
+        self.train_sign_name = ""
+        self.train_start_time = 0.0
+        self.train_samples = []
