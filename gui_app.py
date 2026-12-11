@@ -129,3 +129,8 @@ class SignTranslatorApp:
                 with open(self.config_file, "r", encoding="utf-8") as f:
                     return json.load(f)
             return {}
+
+        def _save_config(self):
+            with open(self.config_file, "w", encoding="utf-8") as f:
+                json.dump(
+                    {
