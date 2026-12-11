@@ -128,3 +128,4 @@ class SignTranslatorApp:
             if os.path.exists(self.config_file):
                 with open(self.config_file, "r", encoding="utf-8") as f:
                     return json.load(f)
+            return {}
