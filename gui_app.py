@@ -123,3 +123,8 @@ class SignTranslatorApp:
         self.cap = cv2.VideoCapture(0)
         self.root.protocol("WM_DELETE_WINDOW", self.on_close)
         self.update_frame()
+
+        def _load_config(self):
+            if os.path.exists(self.config_file):
+                with open(self.config_file, "r", encoding="utf-8") as f:
+                    return json.load(f)
