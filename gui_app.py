@@ -134,3 +134,10 @@ class SignTranslatorApp:
             with open(self.config_file, "w", encoding="utf-8") as f:
                 json.dump(
                     {
+                        "lang": self.current_lang,
+                        "hold_seconds": round(self.hold_seconds.get(), 2),
+                        "auto_speak": self.auto_speak.get(),
+                    },
+                    f,
+                    indent=2,
+                )
