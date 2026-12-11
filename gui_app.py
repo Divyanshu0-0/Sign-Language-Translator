@@ -122,4 +122,4 @@ class SignTranslatorApp:
         self._build_ui()
         self.cap = cv2.VideoCapture(0)
         self.root.protocol("WM_DELETE_WINDOW", self.on_close)
-        
+        self.update_frame()
