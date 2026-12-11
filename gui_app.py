@@ -118,3 +118,8 @@ class SignTranslatorApp:
         )
         self.detector = vision.HandLandmarker.create_from_options(options)
         self.custom_clf = load_classifier()
+
+        self._build_ui()
+        self.cap = cv2.VideoCapture(0)
+        self.root.protocol("WM_DELETE_WINDOW", self.on_close)
+        
