@@ -145,3 +145,6 @@ class SignTranslatorApp:
         def _build_ui(self):
             top = tk.Frame(self.root, bg="#18181b", pady=8)
             top.pack(fill="x", padx=12)
+
+            self.lang_buttons = {}
+            for code, label in [("en", "English"), ("hi", "हिन्दी (Hindi)"), ("kn", "ಕನ್ನಡ (Kannada)")]:
