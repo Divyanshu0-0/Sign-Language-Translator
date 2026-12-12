@@ -156,3 +156,6 @@ class SignTranslatorApp:
                     pady=6,
                     relief="flat",
                     command=lambda c=code: self.set_language(c),
+                )
+                btn.pack(side="left", padx=4)
+                self.lang_buttons[code] = btn
