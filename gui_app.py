@@ -141,3 +141,7 @@ class SignTranslatorApp:
                     f,
                     indent=2,
                 )
+
+        def _build_ui(self):
+            top = tk.Frame(self.root, bg="#18181b", pady=8)
+            top.pack(fill="x", padx=12)
