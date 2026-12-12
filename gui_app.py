@@ -148,3 +148,11 @@ class SignTranslatorApp:
 
             self.lang_buttons = {}
             for code, label in [("en", "English"), ("hi", "हिन्दी (Hindi)"), ("kn", "ಕನ್ನಡ (Kannada)")]:
+                btn = tk.Button(
+                    top,
+                    text=label,
+                    font=("Segoe UI", 11, "bold"),
+                    padx=12,
+                    pady=6,
+                    relief="flat",
+                    command=lambda c=code: self.set_language(c),
