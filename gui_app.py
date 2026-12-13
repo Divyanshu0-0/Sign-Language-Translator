@@ -175,4 +175,10 @@ class SignTranslatorApp:
                 top,
                 text="Auto-Speak",
                 variable=self.auto_speak,
-                
+                bg="#18181b",
+                fg="#e4e4e7",
+                selectcolor="#27272a",
+                activebackground="#18181b",
+                activeforeground="#ffffff",
+                font=("Segoe UI", 10),
+            ).pack(side="right", padx=8)
