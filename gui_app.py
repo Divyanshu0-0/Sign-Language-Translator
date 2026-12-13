@@ -170,3 +170,9 @@ class SignTranslatorApp:
                 relief="flat",
                 command=self.open_sign_manager,
             ).pack(side="right", padx=4)
+
+            tk.Checkbutton(
+                top,
+                text="Auto-Speak",
+                variable=self.auto_speak,
+                
