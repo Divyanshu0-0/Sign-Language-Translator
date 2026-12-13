@@ -163,5 +163,9 @@ class SignTranslatorApp:
             tk.Button(
                 top, text="Manage Signs",
                 bg = "#3f3f46",
-                
+                fg="#ffffff",
+                font=("Segoe UI", 10),
+                padx=10,
+                pady=6,
+                relief="flat",
             )
