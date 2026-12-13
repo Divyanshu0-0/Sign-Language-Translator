@@ -168,4 +168,5 @@ class SignTranslatorApp:
                 padx=10,
                 pady=6,
                 relief="flat",
-            )
+                command=self.open_sign_manager,
+            ).pack(side="right", padx=4)
