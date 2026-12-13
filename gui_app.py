@@ -161,5 +161,7 @@ class SignTranslatorApp:
                 self.lang_buttons[code] = btn
 
             tk.Button(
+                top, text="Manage Signs",
+                bg = "#3f3f46",
                 
             )
