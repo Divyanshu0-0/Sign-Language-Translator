@@ -159,3 +159,7 @@ class SignTranslatorApp:
                 )
                 btn.pack(side="left", padx=4)
                 self.lang_buttons[code] = btn
+
+            tk.Button(
+                
+            )
