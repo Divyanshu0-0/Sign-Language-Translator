@@ -182,3 +182,6 @@ class SignTranslatorApp:
                 activeforeground="#ffffff",
                 font=("Segoe UI", 10),
             ).pack(side="right", padx=8)
+
+            self.video_label = tk.Label(self.root, bg="#09090b")
+            self.video_label.pack(padx=12, pady=4)
