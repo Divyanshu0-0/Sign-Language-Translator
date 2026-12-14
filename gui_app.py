@@ -188,3 +188,10 @@ class SignTranslatorApp:
 
             self.progress = ttk.Progressbar(self.root, orient="horizontal", length=640, mode="determinate")
             self.progress.pack(padx=12, pady=(2, 6))
+
+            speed_bar = tk.Frame(self.root, bg="#18181b")
+            speed_bar.pack(fill="x", padx=16, pady=(0, 4))
+            tk.Label(speed_bar, text="Hold Speed (sec):", bg="#18181b", fg="#a1a1aa", font=("Segoe UI", 9)
+                     ).pack(side="left")
+            tk.Scale(
+
