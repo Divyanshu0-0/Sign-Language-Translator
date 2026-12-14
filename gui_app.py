@@ -194,4 +194,7 @@ class SignTranslatorApp:
             tk.Label(speed_bar, text="Hold Speed (sec):", bg="#18181b", fg="#a1a1aa", font=("Segoe UI", 9)
                      ).pack(side="left")
             tk.Scale(
+                speed_bar,
+                from_=0.3,
+                to=2.0,
 
