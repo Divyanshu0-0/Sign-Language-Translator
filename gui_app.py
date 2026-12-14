@@ -185,3 +185,6 @@ class SignTranslatorApp:
 
             self.video_label = tk.Label(self.root, bg="#09090b")
             self.video_label.pack(padx=12, pady=4)
+
+            self.progress = ttk.Progressbar(self.root, orient="horizontal", length=640, mode="determinate")
+            self.progress.pack(padx=12, pady=(2, 6))
