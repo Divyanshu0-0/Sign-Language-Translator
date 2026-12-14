@@ -197,4 +197,7 @@ class SignTranslatorApp:
                 speed_bar,
                 from_=0.3,
                 to=2.0,
+                resolution=0.1,
+                orient="horizontal",
+                variable=self.hold_seconds,
 
