@@ -206,3 +206,11 @@ class SignTranslatorApp:
                 troughcolor="#27272a",
                 length=180,
             ).pack(side="left", padx=8)
+
+            self.sign_label = tk.Label(
+                self.root,
+                text="Show a sign...",
+                font=("Segoe UI", 24, "bold"),
+                bg="#18181b",
+                fg="#34d399",
+            )
