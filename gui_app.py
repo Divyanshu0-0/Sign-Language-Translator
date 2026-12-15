@@ -205,5 +205,4 @@ class SignTranslatorApp:
                 highlightthickness=0,
                 troughcolor="#27272a",
                 length=180,
-
-            )
+            ).pack(side="left", padx=8)
