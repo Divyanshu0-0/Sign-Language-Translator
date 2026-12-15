@@ -223,3 +223,9 @@ class SignTranslatorApp:
                 sentence_frame, text="Sentence:", font=("Segoe UI", 10, "bold"),
                 bg="#27272a", fg="#a1a1aa",
             ).pack(anchor="w")
+
+            self.sentence_label = tk.Label(
+                sentence_frame, text="(hold signs to build a sentence)",
+                font=("Segoe UI", 16), bg="#27272a", fg="#ffffff",
+                wraplength=600, justify="left",
+            )
