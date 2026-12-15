@@ -200,4 +200,10 @@ class SignTranslatorApp:
                 resolution=0.1,
                 orient="horizontal",
                 variable=self.hold_seconds,
+                bg="#18181b",
+                fg="#e4e4e7",
+                highlightthickness=0,
+                troughcolor="#27272a",
+                length=180,
 
+            )
