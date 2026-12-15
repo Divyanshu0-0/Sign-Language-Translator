@@ -229,3 +229,7 @@ class SignTranslatorApp:
                 font=("Segoe UI", 16), bg="#27272a", fg="#ffffff",
                 wraplength=600, justify="left",
             )
+            self.sentence_label.pack(anchor="w", pady=(4, 8))
+
+            controls = tk.Frame(sentence_frame, bg="#27272a")
+            controls.pack(fill="x")
