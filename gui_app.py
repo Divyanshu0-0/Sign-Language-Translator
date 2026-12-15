@@ -214,3 +214,7 @@ class SignTranslatorApp:
                 bg="#18181b",
                 fg="#34d399",
             )
+            self.sign_label.pack(pady=4)
+
+            sentence_frame = tk.Frame(self.root, bg="#27272a", padx=12, pady=10)
+            sentence_frame.pack(fill="x", padx=12, pady=8)
