@@ -257,3 +257,5 @@ class SignTranslatorApp:
             def open_train_dialog(self):
                 dialog = tk.Toplevel(self.root)
                 dialog.title("Train New Sign")
+                dialog.configure(bg="#18181b", padx=16, pady=16)
+                dialog.grab_set()
