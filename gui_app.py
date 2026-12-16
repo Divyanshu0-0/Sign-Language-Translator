@@ -251,3 +251,7 @@ class SignTranslatorApp:
                 font=("Segoe UI", 10), relief="flat", padx=12, pady=6,
                 command=self.clear_sentence,
             ).pack(side="left", padx=4)
+
+            self.set_language(self.current_lang)
+
+            
