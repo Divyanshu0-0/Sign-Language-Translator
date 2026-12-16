@@ -259,3 +259,10 @@ class SignTranslatorApp:
                 dialog.title("Train New Sign")
                 dialog.configure(bg="#18181b", padx=16, pady=16)
                 dialog.grab_set()
+
+                fields = [
+                    ("Sign Name (e.g. NAMASTE):", "sign"),
+                    ("English Phrase:", "en"),
+                    ("Hindi (Devanagari, optional):", "hi"),
+                    ("Kannada (Kannada script, optional):", "kn"),
+                ]
