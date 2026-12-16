@@ -254,4 +254,6 @@ class SignTranslatorApp:
 
             self.set_language(self.current_lang)
 
-            
+            def open_train_dialog(self):
+                dialog = tk.Toplevel(self.root)
+                dialog.title("Train New Sign")
