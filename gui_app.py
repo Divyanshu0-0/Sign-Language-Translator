@@ -245,3 +245,9 @@ class SignTranslatorApp:
                 font=("Segoe UI", 10), relief="flat", padx=12, pady=6,
                 command=self.undo_word,
             ).pack(side="left", padx=4)
+
+            tk.Button(
+                controls, text="Clear", bg="#ef4444", fg="#ffffff",
+                font=("Segoe UI", 10), relief="flat", padx=12, pady=6,
+                command=self.clear_sentence,
+            ).pack(side="left", padx=4)
