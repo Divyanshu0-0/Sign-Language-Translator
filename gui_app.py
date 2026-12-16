@@ -233,3 +233,15 @@ class SignTranslatorApp:
 
             controls = tk.Frame(sentence_frame, bg="#27272a")
             controls.pack(fill="x")
+
+            tk.Button(
+            controls, text = "Speak Sentence", bg = "#10b981", fg = "#ffffff",
+            font = ("Segoe UI", 10, "bold"), relief = "flat", padx = 14, pady = 6,
+            command = self.speak_sentence,
+            ).pack(side="left", padx=(0, 6))
+
+            tk.Button(
+                controls, text="Undo", bg="#3f3f46", fg="#ffffff",
+                font=("Segoe UI", 10), relief="flat", padx=12, pady=6,
+                command=self.undo_word,
+            ).pack(side="left", padx=4)
