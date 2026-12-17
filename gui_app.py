@@ -274,3 +274,9 @@ class SignTranslatorApp:
                     entry = tk.Entry(dialog, width=28, font=("Segoe UI", 11))
                     entry.grid(row=i, column=1, padx=(10, 0), pady=4)
                     entries[key] = entry
+
+                    def start_recording():
+                        sign = entries["sign"].get().strip().upper()
+                        if not sign:
+                            messagebox.showwarning("Missing Name", "Please enter a sign name.", parent=dialog)
+                            
