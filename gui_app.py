@@ -271,3 +271,6 @@ class SignTranslatorApp:
                     tk.Label(dialog, text=label, bg="#18181b", fg="#e4e4e7", font=("Segoe UI", 10)).grid(
                         row=i, column=0, sticky="w", pady=4
                     )
+                    entry = tk.Entry(dialog, width=28, font=("Segoe UI", 11))
+                    entry.grid(row=i, column=1, padx=(10, 0), pady=4)
+                    entries[key] = entry
