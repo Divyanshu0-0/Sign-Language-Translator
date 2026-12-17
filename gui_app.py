@@ -266,3 +266,8 @@ class SignTranslatorApp:
                     ("Hindi (Devanagari, optional):", "hi"),
                     ("Kannada (Kannada script, optional):", "kn"),
                 ]
+                entries = {}
+                for i, (label, key) in enumerate(fields):
+                    tk.Label(dialog, text=label, bg="#18181b", fg="#e4e4e7", font=("Segoe UI", 10)).grid(
+                        row=i, column=0, sticky="w", pady=4
+                    )
