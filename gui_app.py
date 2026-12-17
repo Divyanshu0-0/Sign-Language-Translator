@@ -279,4 +279,7 @@ class SignTranslatorApp:
                         sign = entries["sign"].get().strip().upper()
                         if not sign:
                             messagebox.showwarning("Missing Name", "Please enter a sign name.", parent=dialog)
-                            
+                            return
+                            en_text = entries["en"].get().strip() or sign.title()
+                            hi_text = entries["hi"].get().strip()
+                            kn_text = entries["kn"].get().strip()
