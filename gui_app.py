@@ -280,6 +280,9 @@ class SignTranslatorApp:
                         if not sign:
                             messagebox.showwarning("Missing Name", "Please enter a sign name.", parent=dialog)
                             return
-                            en_text = entries["en"].get().strip() or sign.title()
-                            hi_text = entries["hi"].get().strip()
-                            kn_text = entries["kn"].get().strip()
+                        en_text = entries["en"].get().strip() or sign.title()
+                        hi_text = entries["hi"].get().strip()
+                        kn_text = entries["kn"].get().strip()
+
+                        save_translation(sign, en_text, hi_text, kn_text)
+                        self.speaker.reload()
