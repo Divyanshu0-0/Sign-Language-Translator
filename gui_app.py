@@ -311,4 +311,4 @@ class SignTranslatorApp:
 
                     def refresh():
                         for widget in list_frame.winfo_children():
-                            
+                            widget.destroy()
