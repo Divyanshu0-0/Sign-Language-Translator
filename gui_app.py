@@ -301,3 +301,4 @@ class SignTranslatorApp:
 
                 def open_sign_manager(self):
                     win = tk.Toplevel(self.root)
+                    win.title("Manage Trained Signs")
