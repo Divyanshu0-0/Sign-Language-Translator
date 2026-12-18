@@ -7,6 +7,7 @@ from logging import config
 from tkinter import messagebox, ttk
 import cv2
 import mediapipe as mp
+from fontTools.misc.symfont import last
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 from PIL import Image, ImageTk
@@ -309,3 +310,5 @@ class SignTranslatorApp:
                     list_frame.pack(fill="both", expand=True)
 
                     def refresh():
+                        for widget in list_frame.winfo_children():
+                            
