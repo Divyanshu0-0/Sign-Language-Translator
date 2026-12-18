@@ -307,3 +307,5 @@ class SignTranslatorApp:
 
                     list_frame = tk.Frame(win, bg="#18181b")
                     list_frame.pack(fill="both", expand=True)
+
+                    def refresh():
