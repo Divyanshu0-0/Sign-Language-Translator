@@ -302,3 +302,5 @@ class SignTranslatorApp:
                 def open_sign_manager(self):
                     win = tk.Toplevel(self.root)
                     win.title("Manage Trained Signs")
+                    win.configure(bg="#18181b", padx=16, pady=16)
+                    win.grab_set()
