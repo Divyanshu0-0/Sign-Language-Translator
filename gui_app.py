@@ -297,3 +297,5 @@ class SignTranslatorApp:
                         dialog, text="Start Recording (2s Countdown)", bg="#3b82f6", fg="#ffffff",
                         font=("Segoe UI", 10, "bold"), relief="flat", padx=14, pady=8,
                         command=start_recording,
+                    ).grid(row=len(fields), column=0, columnspan=2, pady=(12, 0))
+                    
