@@ -304,3 +304,6 @@ class SignTranslatorApp:
                     win.title("Manage Trained Signs")
                     win.configure(bg="#18181b", padx=16, pady=16)
                     win.grab_set()
+
+                    list_frame = tk.Frame(win, bg="#18181b")
+                    list_frame.pack(fill="both", expand=True)
