@@ -298,4 +298,6 @@ class SignTranslatorApp:
                         font=("Segoe UI", 10, "bold"), relief="flat", padx=14, pady=8,
                         command=start_recording,
                     ).grid(row=len(fields), column=0, columnspan=2, pady=(12, 0))
-                    
+
+                def open_sign_manager(self):
+                    win = tk.Toplevel(self.root)
