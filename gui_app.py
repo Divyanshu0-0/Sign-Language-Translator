@@ -286,3 +286,9 @@ class SignTranslatorApp:
 
                         save_translation(sign, en_text, hi_text, kn_text)
                         self.speaker.reload()
+
+                        self.train_sign_name = sign
+                        self.train_samples = []
+                        self.train_start_time = time.time()
+                        self.mode = "COUNTDOWN"
+                        dialog.destroy()
