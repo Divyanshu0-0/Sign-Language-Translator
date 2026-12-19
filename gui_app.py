@@ -312,3 +312,9 @@ class SignTranslatorApp:
                     def refresh():
                         for widget in list_frame.winfo_children():
                             widget.destroy()
+                        signs = list_trained_signs()
+                        if not signs:
+                            tk.Label(
+                                list_frame,
+                                text="No custom signs trained yet.\nClick '+ Train Sign' to add some!",
+                                bg="#18181b",
