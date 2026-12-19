@@ -323,3 +323,5 @@ class SignTranslatorApp:
                                 pady=12,
                             ).pack()
                             return
+
+                        for name, count in sorted(signs.items()):
