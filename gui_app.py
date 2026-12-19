@@ -318,3 +318,8 @@ class SignTranslatorApp:
                                 list_frame,
                                 text="No custom signs trained yet.\nClick '+ Train Sign' to add some!",
                                 bg="#18181b",
+                                fg="#a1a1aa",
+                                font=("Segoe UI", 10),
+                                pady=12,
+                            ).pack()
+                            return
