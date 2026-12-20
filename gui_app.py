@@ -325,3 +325,6 @@ class SignTranslatorApp:
                             return
 
                         for name, count in sorted(signs.items()):
+                            row = tk.Frame(list_frame, bg="#27272a", padx=10, pady=6)
+                            row.pack(fill="x", pady=3)
+                            tk.Label(
