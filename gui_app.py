@@ -338,7 +338,10 @@ class SignTranslatorApp:
                                 row,
                                 text="Delete",
                                 bg="#ef4444",
-                                fg="#ffffff"
-                                font = ("Segoe UI", 9, "bold"), \
-                                relief = "flat", \
-                                padx = 10,
+                                fg="#ffffff",
+                                font=("Segoe UI", 9, "bold"),
+                                relief="flat",
+                                padx=10,
+                                pady=3,
+                                command=lambda s=name: remove(s),
+                            ).pack(side="right")
