@@ -339,3 +339,6 @@ class SignTranslatorApp:
                                 text="Delete",
                                 bg="#ef4444",
                                 fg="#ffffff"
+                                font = ("Segoe UI", 9, "bold"), \
+                                relief = "flat", \
+                                padx = 10,
