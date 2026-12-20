@@ -328,3 +328,8 @@ class SignTranslatorApp:
                             row = tk.Frame(list_frame, bg="#27272a", padx=10, pady=6)
                             row.pack(fill="x", pady=3)
                             tk.Label(
+                                row,
+                                text=f"{name}  ({count} samples)",
+                                bg="#27272a",
+                                fg="#ffffff",
+                                font=("Segoe UI", 11),
