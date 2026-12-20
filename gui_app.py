@@ -336,3 +336,6 @@ class SignTranslatorApp:
                             ).pack(side="left")
                             tk.Button(
                                 row,
+                                text="Delete",
+                                bg="#ef4444",
+                                fg="#ffffff"
