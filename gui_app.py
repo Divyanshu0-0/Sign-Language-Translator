@@ -333,3 +333,6 @@ class SignTranslatorApp:
                                 bg="#27272a",
                                 fg="#ffffff",
                                 font=("Segoe UI", 11),
+                            ).pack(side="left")
+                            tk.Button(
+                                row,
