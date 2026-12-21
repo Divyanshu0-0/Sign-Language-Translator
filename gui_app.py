@@ -351,4 +351,8 @@ class SignTranslatorApp:
                         refresh()
                     refresh()
 
+                def set_language(self, lang):
+                    self.current_lang = lang
+                    for code, btn in self.lang_buttons.items():
+                        btn.configure(
 
