@@ -345,3 +345,10 @@ class SignTranslatorApp:
                                 pady=3,
                                 command=lambda s=name: remove(s),
                             ).pack(side="right")
+
+                    def remove(sign_name):
+                        self.custom_clf = delete_sign(sign_name)
+                        refresh()
+                    refresh()
+
+
