@@ -363,4 +363,6 @@ class SignTranslatorApp:
                     def refresh_sentence_display(self):
                         if not self.sentence_signs:
                             self.sentence_label.configure(text="(hold signs to build a sentence)", fg="#71717a")
+                            return
+                            words = [self.speaker.get_native(s, self.current_lang) for s in self.sentence_signs]
                             
