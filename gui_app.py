@@ -358,5 +358,9 @@ class SignTranslatorApp:
                             bg="#10b981" if code == lang else "#27272a",
                             fg="#ffffff" if code == lang else "#d4d4d8",
                         )
+                    self.refresh_sentence_display()
 
-
+                    def refresh_sentence_display(self):
+                        if not self.sentence_signs:
+                            self.sentence_label.configure(text="(hold signs to build a sentence)", fg="#71717a")
+                            
