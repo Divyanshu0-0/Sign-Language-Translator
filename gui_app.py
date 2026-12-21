@@ -355,4 +355,8 @@ class SignTranslatorApp:
                     self.current_lang = lang
                     for code, btn in self.lang_buttons.items():
                         btn.configure(
+                            bg="#10b981" if code == lang else "#27272a",
+                            fg="#ffffff" if code == lang else "#d4d4d8",
+                        )
+
 
