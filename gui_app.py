@@ -370,3 +370,5 @@ class SignTranslatorApp:
                     def speak_sentence(self):
                         if not self.sentence_signs:
                             return
+                        words = [self.speaker.get_native(s, self.current_lang) for s in self.sentence_signs]
+                        
