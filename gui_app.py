@@ -378,3 +378,6 @@ class SignTranslatorApp:
                             if self.sentence_signs:
                                 self.sentence_signs.pop()
                                 self.refresh_sentence_display()
+
+                        def clear_sentence(self):
+                            self.sentence_signs.clear()
