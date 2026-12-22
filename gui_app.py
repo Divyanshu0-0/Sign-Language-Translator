@@ -381,3 +381,5 @@ class SignTranslatorApp:
 
                         def clear_sentence(self):
                             self.sentence_signs.clear()
+                            self.last_added_sign = None
+                            self.refresh_sentence_display()
