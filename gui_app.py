@@ -371,4 +371,10 @@ class SignTranslatorApp:
                         if not self.sentence_signs:
                             return
                         words = [self.speaker.get_native(s, self.current_lang) for s in self.sentence_signs]
+
                         self.speaker.say_text(" ".join(words), self.current_lang)
+
+                        def undo_word(self):
+                            if self.sentence_signs:
+                                self.sentence_signs.pop()
+                                self.refresh_sentence_display()
