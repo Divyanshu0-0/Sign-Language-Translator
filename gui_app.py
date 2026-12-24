@@ -386,3 +386,4 @@ class SignTranslatorApp:
 
                         def classify_sign(self, result):
                             if self.custom_clf is not None:
+                                feats = extract_two_hand_features(result)
