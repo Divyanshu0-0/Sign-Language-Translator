@@ -383,3 +383,6 @@ class SignTranslatorApp:
                             self.sentence_signs.clear()
                             self.last_added_sign = None
                             self.refresh_sentence_display()
+
+                        def classify_sign(self, result):
+                            if self.custom_clf is not None:
