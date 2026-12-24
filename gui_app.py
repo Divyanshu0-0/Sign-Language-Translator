@@ -389,3 +389,6 @@ class SignTranslatorApp:
                                 feats = extract_two_hand_features(result)
                                 probs = self.custom_clf.predict_proba([feats])[0]
                                 best_idx = probs.argmax()
+                                if probs[best_idx] >= 0.75:
+                                    return self.custom_clf.classes_[best_idx]
+                                return None
