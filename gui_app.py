@@ -394,3 +394,7 @@ class SignTranslatorApp:
                                 return None
                             return classify_rules(result.hand_landmarks[0])
 
+                        def update_frame(self):
+                            ok, frame = self.cap.read()
+                            if ok:
+                                fra
