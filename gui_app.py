@@ -397,4 +397,5 @@ class SignTranslatorApp:
                         def update_frame(self):
                             ok, frame = self.cap.read()
                             if ok:
-                                fra
+                                frame = cv2.flip(frame, 1)
+                                rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
