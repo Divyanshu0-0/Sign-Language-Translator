@@ -399,3 +399,6 @@ class SignTranslatorApp:
                             if ok:
                                 frame = cv2.flip(frame, 1)
                                 rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+                                mp_image = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)
+
+                                ts = max(int(time.time() * 1000), self.last_ts + 1)
