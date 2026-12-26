@@ -404,3 +404,6 @@ class SignTranslatorApp:
                                 ts = max(int(time.time() * 1000), self.last_ts + 1)
                                 self.last_ts = ts
                                 result = self.detector.detect_for_video(mp_image, ts)
+
+                                for hand in result.hand_landmarks:
+                                    draw_hand(frame, hand)
