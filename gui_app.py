@@ -411,3 +411,7 @@ class SignTranslatorApp:
                                     now = time.time()
 
                                     if self.mode == "COUNTDOWN":
+                                        remaining = max(0.0, 2.0 - (now - self.train_start_time))
+                                        self.sign_label.configure(
+                                            text=f"Get ready for '{self.train_sign_name}'... {remaining:.1f}s",
+                                            fg="#fbbf24",
