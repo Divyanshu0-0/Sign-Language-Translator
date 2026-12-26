@@ -415,3 +415,6 @@ class SignTranslatorApp:
                                         self.sign_label.configure(
                                             text=f"Get ready for '{self.train_sign_name}'... {remaining:.1f}s",
                                             fg="#fbbf24",
+                                        )
+                                        if remaining <= 0:
+                                            self.mode = "RECORDING"
