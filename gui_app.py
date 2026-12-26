@@ -421,3 +421,5 @@ class SignTranslatorApp:
 
                                         elif self.mode == "RECORDING":
                                             if result.hand_landmarks:
+                                                self.train_samples.append(extract_two_hand_features(result))
+                                            count = len(self.train_samples)
