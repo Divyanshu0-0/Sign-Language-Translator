@@ -407,3 +407,7 @@ class SignTranslatorApp:
 
                                 for hand in result.hand_landmarks:
                                     draw_hand(frame, hand)
+
+                                    now = time.time()
+
+                                    if self.mode == "COUNTDOWN":
