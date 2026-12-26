@@ -418,3 +418,6 @@ class SignTranslatorApp:
                                         )
                                         if remaining <= 0:
                                             self.mode = "RECORDING"
+
+                                        elif self.mode == "RECORDING":
+                                            if result.hand_landmarks:
