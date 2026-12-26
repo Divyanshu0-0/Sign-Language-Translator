@@ -423,3 +423,7 @@ class SignTranslatorApp:
                                             if result.hand_landmarks:
                                                 self.train_samples.append(extract_two_hand_features(result))
                                             count = len(self.train_samples)
+                                            self.progress["value"] = (count / SAMPLES_PER_SIGN) * 100
+                                            self.sign_label.configure(
+                                                text=f"Recording '{self.train_sign_name}': {count}/{SAMPLES_PER_SIGN}",
+                                                fg="#60a5fa",
