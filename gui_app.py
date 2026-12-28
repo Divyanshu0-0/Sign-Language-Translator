@@ -446,3 +446,6 @@ class SignTranslatorApp:
                                                 detected_sign = self.classify_sign(
                                                     result) if result.hand_landmarks else Nonehold_sec = self.hold_seconds.get()
                                                 if detected_sign:
+                                                    native_word = self.speaker.get_native(detected_sign,
+                                                                                          self.current_lang)
+                                                    self.sign_label.configure(text=native_word, fg="#34d399")
