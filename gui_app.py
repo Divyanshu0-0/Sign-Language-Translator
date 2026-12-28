@@ -442,3 +442,7 @@ class SignTranslatorApp:
                                                     )
                                                     self.mode = "LIVE"
                                                     self.progress["value"] = 0
+                                            else:
+                                                detected_sign = self.classify_sign(
+                                                    result) if result.hand_landmarks else Nonehold_sec = self.hold_seconds.get()
+                                                if detected_sign:
