@@ -427,3 +427,7 @@ class SignTranslatorApp:
                                             self.sign_label.configure(
                                                 text=f"Recording '{self.train_sign_name}': {count}/{SAMPLES_PER_SIGN}",
                                                 fg="#60a5fa",
+                                            )
+                                            if count >= SAMPLES_PER_SIGN:
+                                                clf, total_signs = add_samples_and_train(self.train_sign_name,
+                                                                                         self.train_samples)
