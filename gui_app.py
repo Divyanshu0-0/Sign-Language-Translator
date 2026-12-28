@@ -435,6 +435,10 @@ class SignTranslatorApp:
                                                     self.custom_clf = clf
                                                     self.sign_label.configure(text=f"Trained '{self.train_sign_name}'!",
                                                                               fg="#34d399")
-                                                    else:
+                                                else:
                                                     self.sign_label.configure(
                                                         text=f"Saved! Train 1 more sign to activate AI ({total_signs}/2)",
+                                                        fg="#fbbf24",
+                                                    )
+                                                    self.mode = "LIVE"
+                                                    self.progress["value"] = 0
