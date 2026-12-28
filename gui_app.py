@@ -431,3 +431,5 @@ class SignTranslatorApp:
                                             if count >= SAMPLES_PER_SIGN:
                                                 clf, total_signs = add_samples_and_train(self.train_sign_name,
                                                                                          self.train_samples)
+                                                if clf is not None:
+                                                    self.custom_clf = clf
