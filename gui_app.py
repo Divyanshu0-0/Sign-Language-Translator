@@ -433,3 +433,5 @@ class SignTranslatorApp:
                                                                                          self.train_samples)
                                                 if clf is not None:
                                                     self.custom_clf = clf
+                                                    self.sign_label.configure(text=f"Trained '{self.train_sign_name}'!",
+                                                                              fg="#34d399")
