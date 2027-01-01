@@ -464,3 +464,8 @@ class SignTranslatorApp:
                                                                 self.speaker.say(detected_sign, self.current_lang)
                                                                 self.last_added_sign = detected_sign
                                                             else:
+                                                                self.sign_label.configure(text="Show a sign...",
+                                                                                          fg="#34d399")
+                                                                self.progress["value"] = 0
+                                                                self.candidate_sign = None
+                                                                self.last_added_sign = None
