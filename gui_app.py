@@ -461,3 +461,6 @@ class SignTranslatorApp:
                                                             self.sentence_signs.append(detected_sign)
                                                             self.refresh_sentence_display()
                                                             if self.auto_speak.get():
+                                                                self.speaker.say(detected_sign, self.current_lang)
+                                                                self.last_added_sign = detected_sign
+                                                            else:
