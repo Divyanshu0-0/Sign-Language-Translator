@@ -449,3 +449,7 @@ class SignTranslatorApp:
                                                     native_word = self.speaker.get_native(detected_sign,
                                                                                           self.current_lang)
                                                     self.sign_label.configure(text=native_word, fg="#34d399")
+
+                                                    if detected_sign != self.candidate_sign:
+                                                        self.candidate_sign = detected_sign
+                                                        self.candidate_start = now
