@@ -456,3 +456,7 @@ class SignTranslatorApp:
 
                                                         elapsed = now - self.candidate_start
                                                         self.progress["value"] = min((elapsed / hold_sec) * 100, 100)
+
+                                                        if elapsed >= hold_sec and detected_sign != self.last_added_sign:
+                                                            self.sentence_signs.append(detected_sign)
+                                                            
