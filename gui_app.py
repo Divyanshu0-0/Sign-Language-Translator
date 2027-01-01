@@ -469,3 +469,5 @@ class SignTranslatorApp:
                                                                 self.progress["value"] = 0
                                                                 self.candidate_sign = None
                                                                 self.last_added_sign = None
+
+                                                                display_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
