@@ -453,3 +453,6 @@ class SignTranslatorApp:
                                                     if detected_sign != self.candidate_sign:
                                                         self.candidate_sign = detected_sign
                                                         self.candidate_start = now
+
+                                                        elapsed = now - self.candidate_start
+                                                        self.progress["value"] = min((elapsed / hold_sec) * 100, 100)
