@@ -459,4 +459,5 @@ class SignTranslatorApp:
 
                                                         if elapsed >= hold_sec and detected_sign != self.last_added_sign:
                                                             self.sentence_signs.append(detected_sign)
-                                                            
+                                                            self.refresh_sentence_display()
+                                                            if self.auto_speak.get():
