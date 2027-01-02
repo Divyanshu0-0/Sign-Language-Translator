@@ -474,3 +474,7 @@ class SignTranslatorApp:
                                                                 img = ImageTk.PhotoImage(Image.fromarray(display_rgb))
                                                                 self.video_label.imgtk = img
                                                                 self.video_label.configure(image=img)
+
+                                                                self.root.after(15, self.update_frame)
+
+                                                                def on_close(self):
