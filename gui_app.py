@@ -480,3 +480,4 @@ class SignTranslatorApp:
                                                                 def on_close(self):
                                                                     self._save_config()
                                                                     self.cap.release()
+                                                                    self.root.destroy()
