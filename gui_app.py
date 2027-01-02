@@ -478,3 +478,4 @@ class SignTranslatorApp:
                                                                 self.root.after(15, self.update_frame)
 
                                                                 def on_close(self):
+                                                                    self._save_config()
